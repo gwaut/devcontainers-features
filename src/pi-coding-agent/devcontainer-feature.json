@@ -1,7 +1,7 @@
 {
     "name": "Pi Coding Agent Feature",
     "id": "pi-coding-agent",
-    "version": "0.0.1",
+    "version": "0.0.3",
     "description": "A feature which installs the Pi Coding Agent",
     "options": {
         "version": {
