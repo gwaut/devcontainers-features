@@ -14,4 +14,5 @@ fi
 
 # install Pi Coding Agent
 su - "$USERNAME" -c "npm install -g --ignore-scripts @earendil-works/pi-coding-agent@${PI_VERSION:-latest}"
+su - "$USERNAME" -c "npm cache clean --force"
 
