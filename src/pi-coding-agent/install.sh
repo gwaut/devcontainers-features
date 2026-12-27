@@ -14,5 +14,6 @@ fi
 
 # install Pi Coding Agent
 su - "$USERNAME" -c "npm install -g --ignore-scripts @earendil-works/pi-coding-agent@${PI_VERSION:-latest}"
+# remove cache to reduce image size
 su - "$USERNAME" -c "npm cache clean --force"
 
